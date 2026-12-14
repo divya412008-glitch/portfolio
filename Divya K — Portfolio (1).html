@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Divya K — AI & ML Student Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Divya K, a second-year B.E. CSE (AIML) student at Sri Eshwar College of Engineering. Pastel lavender, peach and mint design with a typing role line, journey timeline, project cards (SignalBridge AI, Senti Voice, Cine BookPro), skills, certifications and contact links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf8ff;--surface:#ffffff;--text:#2e2a4a;--muted:#6b6788;--line:#e8e1fa;--accent:#6d5be0;--on-accent:#ffffff;
+--lav:#ebe5ff;--peach:#ffe8dc;--mint:#dff5ea;--sky:#dcedff;--rose:#ffe4ef;--lav-t:#4a3fb0;--peach-t:#a14a1f;--mint-t:#1f6b47;--sky-t:#245a9a;--rose-t:#a3345f;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2b2746;--surface:#363157;--text:#f1edff;--muted:#bdb6dd;--line:#4a4472;--accent:#b8a9ff;--on-accent:#2b2746;--lav:#433c75;--peach:#5a4140;--mint:#2f5448;--sky:#34517a;--rose:#5c3a55;--lav-t:#d9d1ff;--peach-t:#ffd3bd;--mint-t:#bff0d9;--sky-t:#cbe4ff;--rose-t:#ffd0e3;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2b2746;--surface:#363157;--text:#f1edff;--muted:#bdb6dd;--line:#4a4472;--accent:#b8a9ff;--on-accent:#2b2746;--lav:#433c75;--peach:#5a4140;--mint:#2f5448;--sky:#34517a;--rose:#5c3a55;--lav-t:#d9d1ff;--peach-t:#ffd3bd;--mint-t:#bff0d9;--sky-t:#cbe4ff;--rose-t:#ffd0e3;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:20}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:21;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:14px}
+.brand{font-weight:800;font-size:1.1rem;letter-spacing:-.02em}
+.brand i{font-style:normal;color:var(--accent)}
+.links{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.links a{font-size:.88rem;font-weight:600;color:var(--muted);padding:6px 12px;border-radius:99px;white-space:nowrap}
+.links a:hover{background:var(--lav)}
+.links a.on{background:var(--lav);color:var(--lav-t)}
+.hero{position:relative;padding:64px 0 48px}
+.blob{position:absolute;border-radius:50%;z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:36px;align-items:center}
+.chip{display:inline-block;font-size:.8rem;font-weight:700;background:var(--mint);color:var(--mint-t);padding:6px 14px;border-radius:99px}
+h1{font-size:clamp(2.7rem,8vw,4.8rem);line-height:1.02;letter-spacing:-.045em;margin:18px 0 10px;font-weight:800}
+h1 em{font-style:normal;color:var(--accent)}
+.role{font-size:clamp(1.15rem,3vw,1.5rem);font-weight:700;min-height:2em;color:var(--peach-t)}
+.role::after{content:"|";margin-left:2px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--muted);max-width:540px;margin:8px 0 26px;font-size:1.05rem}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{padding:12px 22px;border-radius:12px;font-weight:700;font-size:.95rem;background:var(--surface);border:1.5px solid var(--line);transition:transform .2s}
+.btn.p{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+.pcard{background:var(--lav);border-radius:28px;padding:26px;text-align:center;position:relative}
+.av{width:112px;height:112px;border-radius:50%;background:var(--peach);color:var(--peach-t);display:grid;place-items:center;font-size:2.4rem;font-weight:800;margin:0 auto 14px;border:5px solid var(--surface)}
+.pcard b{display:block;font-size:1.15rem}
+.pcard small{color:var(--muted)}
+.mini{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.mini span{font-size:.78rem;font-weight:700;padding:4px 12px;border-radius:99px;background:var(--surface)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:44px}
+.stat{border-radius:20px;padding:18px 20px}
+.stat b{display:block;font-size:1.9rem;letter-spacing:-.03em;line-height:1.1}
+.stat span{font-size:.85rem;font-weight:600}
+.s1{background:var(--lav);color:var(--lav-t)}.s2{background:var(--peach);color:var(--peach-t)}.s3{background:var(--mint);color:var(--mint-t)}.s4{background:var(--sky);color:var(--sky-t)}
+section{padding:60px 0}
+.tag{font-size:.8rem;font-weight:800;letter-spacing:.1em;color:var(--accent)}
+h2{font-size:clamp(1.7rem,4.5vw,2.4rem);letter-spacing:-.035em;margin:6px 0 10px;font-weight:800}
+.sub{color:var(--muted);max-width:620px;margin:0 0 30px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+.facts{background:var(--sky);border-radius:22px;padding:22px;display:grid;gap:14px;align-content:start;color:var(--sky-t)}
+.facts small{display:block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;opacity:.8}
+.facts div{font-weight:600}
+.tl{position:relative;margin:0;padding:0 0 0 28px;list-style:none;border-left:3px solid var(--line)}
+.tl li{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:14px}
+.tl li::before{content:"";position:absolute;left:-39px;top:20px;width:15px;height:15px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.tl small{font-weight:800;color:var(--accent);font-size:.78rem}
+.tl b{display:block}
+.tl span{color:var(--muted);font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .25s}
+.card:hover{transform:translateY(-4px)}
+.card h3{margin:0;font-size:1.25rem;letter-spacing:-.02em}
+.card p{margin:0;font-size:.95rem;opacity:.88}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.badge{font-size:.72rem;font-weight:800;padding:4px 11px;border-radius:99px;background:var(--surface)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tags span{font-size:.74rem;font-weight:600;background:var(--surface);padding:3px 10px;border-radius:99px}
+.c1{background:var(--lav);color:var(--lav-t)}.c2{background:var(--peach);color:var(--peach-t)}.c3{background:var(--mint);color:var(--mint-t)}.c4{background:var(--sky);color:var(--sky-t)}.c5{background:var(--rose);color:var(--rose-t)}
+h4{margin:40px 0 16px;font-size:1.1rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.sk{border-radius:22px;padding:20px}
+.sk b{display:block;margin-bottom:10px}
+.sk div{display:flex;flex-wrap:wrap;gap:7px}
+.sk span{font-size:.82rem;font-weight:600;background:var(--surface);padding:4px 12px;border-radius:99px}
+ul.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ul.list li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+ul.list small{color:var(--muted);font-weight:600}
+ul.list a{color:var(--accent);font-weight:700}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.contact a{border-radius:20px;padding:20px;display:block;transition:transform .25s}
+.contact a:hover{transform:translateY(-3px)}
+.contact small{display:block;font-weight:700;opacity:.8}
+.contact b{word-break:break-word}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.85rem;text-align:center}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+@media(max-width:760px){.hero-grid,.about{grid-template-columns:1fr}.hero{padding-top:40px}.pcard{order:-1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.role::after{animation:none}.card,.btn,.contact a{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#top">Divya<i>.</i>K</a>
+<div class="links" id="nav"><a href="#about">About</a><a href="#journey">Journey</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<span class="blob" style="width:260px;height:260px;background:var(--rose);right:-80px;top:20px;opacity:.7"></span>
+<span class="blob" style="width:160px;height:160px;background:var(--sky);left:-60px;bottom:40px;opacity:.7"></span>
+<div class="hero-grid">
+<div>
+<span class="chip">B.E. CSE (AIML) · Sri Eshwar College of Engineering</span>
+<h1>Hi, I’m <em>Divya K</em></h1>
+<div class="role" id="role" aria-live="off">AI &amp; ML student</div>
+<p class="lead">I build AI applications that make technology more accessible, from sign-language translation to multilingual emotion analysis.</p>
+<div class="btns">
+<a class="btn p" href="#projects">View projects</a>
+<a class="btn" href="https://github.com/divya412008-glitch" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/divya-k-4417a9380" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+<div class="pcard">
+<div class="av">DK</div>
+<b>Divya K</b><small>Second-year AI &amp; ML student</small>
+<div class="mini"><span>Python</span><span>NLP</span><span>Computer vision</span><span>Accessibility AI</span></div>
+</div>
+</div>
+<div class="stats">
+<div class="stat s1"><b>8.7</b><span>CGPA after Semester II</span></div>
+<div class="stat s2"><b>850+</b><span>SkillRack problems</span></div>
+<div class="stat s3"><b>100+</b><span>LeetCode problems</span></div>
+<div class="stat s4"><b>3</b><span>projects built</span></div>
+</div>
+</div>
+
+<section id="about" class="rv">
+<span class="tag">01 / ABOUT</span>
+<h2>Building AI that people can actually use</h2>
+<div class="about">
+<div>
+<p>I’m a second-year Computer Science and Engineering (AI & ML) student at Sri Eshwar College of Engineering. I enjoy projects where AI solves a real problem for real people: helping Deaf and hard-of-hearing users communicate, understanding emotions in Tamil and Tanglish, and spotting problems in industrial settings.</p>
+<p>I learn by building. Every project below started as a problem, became a working prototype, and is labelled honestly as built or still a concept.</p>
+</div>
+<div class="facts">
+<div><small>Studying</small>B.E. CSE (AIML), 2025–2029</div>
+<div><small>Focus</small>Accessibility AI, NLP, computer vision</div>
+<div><small>Goal</small>AI Engineer in industrial automation and accessibility</div>
+<div><small>Based in</small>Tamil Nadu, India</div>
+</div>
+</div>
+</section>
+
+<section id="journey" class="rv">
+<span class="tag">02 / JOURNEY</span>
+<h2>How my work has grown</h2>
+<p class="sub">From school results to AI projects in two years.</p>
+<ul class="tl">
+<li><small>2022–2023</small><b>Secondary school (SSLC), 94.8%</b><span>Jaycees Matriculation Higher Secondary School</span></li>
+<li><small>2024–2025</small><b>Higher secondary (HSC), 95%</b><span>Jaycees Matriculation Higher Secondary School</span></li>
+<li><small>2025</small><b>Joined Sri Eshwar College of Engineering</b><span>B.E. CSE (AIML), batch 2025–2029</span></li>
+<li><small>2025</small><b>Built Cine BookPro</b><span>My first full web project, using HTML, CSS and JavaScript</span></li>
+<li><small>2026</small><b>Built Senti Voice</b><span>Emotion analysis in English, Tamil and Tanglish</span></li>
+<li><small>2026</small><b>Built SignalBridge AI</b><span>Real-time sign, speech and text translation</span></li>
+</ul>
+</section>
+
+<section id="projects" class="rv">
+<span class="tag">03 / PROJECTS</span>
+<h2>What I’ve built</h2>
+<p class="sub">Three finished projects first, then hackathon ideas I’m still developing, each labelled by stage.</p>
+<div class="grid">
+<article class="card c1"><div class="top"><h3>SignalBridge AI</h3><span class="badge">Built · 2026</span></div>
+<p>A real-time platform that translates between sign language, speech and text for Deaf and hard-of-hearing users. It combines hand-landmark tracking, speech recognition and generative AI, with an Emergency Mode for high-stakes signs and modes for healthcare, education and government services.</p>
+<div class="tags"><span>Python</span><span>FastAPI</span><span>React</span><span>OpenCV</span><span>MediaPipe</span><span>TensorFlow</span><span>Whisper</span><span>Gemini API</span></div></article>
+<article class="card c2"><div class="top"><h3>Senti Voice</h3><span class="badge">Built · 2026</span></div>
+<p>An emotion and sentiment analysis app that reads both text and voice, in English, Tamil and Tanglish. Flask APIs return real-time predictions with confidence scores and voice transcription through a web interface.</p>
+<div class="tags"><span>Python</span><span>Flask</span><span>TensorFlow</span><span>Transformers</span><span>SpeechRecognition</span><span>SQLite</span></div></article>
+<article class="card c3"><div class="top"><h3>Cine BookPro</h3><span class="badge">Built · 2025</span></div>
+<p>A responsive movie ticket booking site where users browse movies, pick show timings, choose seats and get instant booking confirmation, with automatic ticket pricing.</p>
+<div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span><span>Local Storage</span></div></article>
+</div>
+<h4>Hackathon ideas and concepts</h4>
+<div class="grid">
+<article class="card c4"><div class="top"><h3>InspectAI</h3><span class="badge">Concept</span></div>
+<p>A factory inspection tool that works from just a phone camera, using agentic prioritisation to rank issues, with auto-generated PDF reports and a live dashboard. Developed for PEC Hacks 4.0.</p>
+<div class="tags"><span>LangChain</span><span>Gemini</span><span>Dashboard</span></div></article>
+<article class="card c5"><div class="top"><h3>SafeFusion AI</h3><span class="badge">Design stage</span></div>
+<p>An industrial pedestrian-safety system that fuses synchronised RGB and thermal camera data to detect people, predict collision risk and raise graded warnings.</p>
+<div class="tags"><span>Computer vision</span><span>Sensor fusion</span></div></article>
+<article class="card c3"><div class="top"><h3>Forest Surveillance AI</h3><span class="badge">Proposed</span></div>
+<p>A monitoring system for large Kerala forests that uses satellite images and camera traps to detect fires, illegal logging and injured animals, then alerts officers with location and evidence.</p>
+<div class="tags"><span>ML / DL</span><span>Satellite imagery</span><span>Alerts</span></div></article>
+<article class="card c2"><div class="top"><h3>AeroLeak AI</h3><span class="badge">Concept</span></div>
+<p>AI-based compressed-air leak detection aimed at Indian MSMEs, framed around Industry 4.0 and the energy small factories lose to leaks.</p>
+<div class="tags"><span>Industrial AI</span><span>MSME</span></div></article>
+</div>
+</section>
+
+<section id="skills" class="rv">
+<span class="tag">04 / SKILLS</span>
+<h2>Tools I use</h2>
+<p class="sub">Grouped by area, drawn from the projects above.</p>
+<div class="skills">
+<div class="sk c1"><b>Languages</b><div><span>Python</span><span>C</span><span>C++</span><span>Java</span><span>JavaScript</span></div></div>
+<div class="sk c2"><b>AI / ML</b><div><span>Machine Learning</span><span>Deep Learning</span><span>NLP</span><span>Computer Vision</span><span>TensorFlow</span><span>Transformers</span><span>OpenCV</span><span>MediaPipe</span><span>Whisper</span><span>Gemini API</span></div></div>
+<div class="sk c3"><b>Web and backend</b><div><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>React</span><span>Flask</span><span>FastAPI</span><span>REST APIs</span></div></div>
+<div class="sk c4"><b>Databases</b><div><span>SQL</span><span>SQLite</span><span>MongoDB</span></div></div>
+<div class="sk c5"><b>Core CS</b><div><span>OOPS</span><span>DSA</span><span>DBMS</span></div></div>
+<div class="sk c1"><b>Tools</b><div><span>Git</span><span>GitHub</span><span>VS Code</span><span>Excel</span><span>PowerPoint</span><span>Canva</span></div></div>
+</div>
+</section>
+
+<section id="achievements" class="rv">
+<span class="tag">05 / ACHIEVEMENTS</span>
+<h2>Certifications and coding profiles</h2>
+<h4>Certifications</h4>
+<ul class="list">
+<li><span>Python for AI</span><small>NPTEL</small></li>
+<li><span>Mastering Data Structures and Algorithms using C and C++</span><small>Udemy</small></li>
+<li><span>Java Programming</span><small>Infosys Springboard</small></li>
+<li><span>C for Beginners</span><small>Great Learning</small></li>
+<li><span>JavaScript for Beginners</span><small>Simplilearn</small></li>
+</ul>
+<h4>Coding profiles</h4>
+<ul class="list">
+<li><span>LeetCode · 100+ problems solved</span><a href="https://leetcode.com/u/L463mf24rv/" target="_blank" rel="noopener">View profile</a></li>
+<li><span>SkillRack · 850+ problems solved · 290+ bronze medals</span><a href="https://www.skillrack.com/faces/resume.xhtml?id=557626&amp;key=d74047e9ae0702d5e1dbcdee68c6a0c760534519" target="_blank" rel="noopener">View profile</a></li>
+<li><span>CodeChef · 100+ problems solved</span><a href="https://www.codechef.com/users/slow_chef_27" target="_blank" rel="noopener">View profile</a></li>
+</ul>
+</section>
+
+<section id="contact" class="rv">
+<span class="tag">06 / CONTACT</span>
+<h2>Let’s connect</h2>
+<p class="sub">For internships, collaborations or hackathon teams, email is the fastest way to reach me.</p>
+<div class="contact">
+<a class="c1" href="mailto:divya.k2025aiml@sece.ac.in"><small>Email</small><b>divya.k2025aiml@sece.ac.in</b></a>
+<a class="c2" href="https://www.linkedin.com/in/divya-k-4417a9380" target="_blank" rel="noopener"><small>LinkedIn</small><b>Divya K</b></a>
+<a class="c3" href="https://github.com/divya412008-glitch" target="_blank" rel="noopener"><small>GitHub</small><b>divya412008-glitch</b></a>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Divya K · B.E. CSE (AIML), Sri Eshwar College of Engineering</div></footer>
+<script>
+(function(){
+var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var roles=["AI & ML student","Accessibility AI builder","Python developer","Hackathon enthusiast"];
+var el=document.getElementById("role");
+if(!reduce&&el){var r=0,c=0,del=false;
+(function tick(){var w=roles[r];el.textContent=w.slice(0,c);
+if(!del&&c<w.length){c++;setTimeout(tick,70)}
+else if(!del){del=true;setTimeout(tick,1400)}
+else if(c>0){c--;setTimeout(tick,35)}
+else{del=false;r=(r+1)%roles.length;setTimeout(tick,300)}})();}
+if("IntersectionObserver" in window&&!reduce){
+document.documentElement.classList.add("js");
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08});
+document.querySelectorAll(".rv").forEach(function(n){io.observe(n)});
+var links=document.querySelectorAll("#nav a");
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("section[id]").forEach(function(s){so.observe(s)});
+}
+})();
+</script>
+</body>
+</html>
